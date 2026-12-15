@@ -1,0 +1,23 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "default",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "IFS_ENABLE_TESTS": "ON",
+        "IFS_ENABLE_BENCHMARKS": "ON",
+        "IFS_ENABLE_CUDA": "OFF"
+      }
+    },
+    {
+      "name": "cuda",
+      "inherits": "default",
+      "cacheVariables": {
+        "IFS_ENABLE_CUDA": "ON"
+      }
+    }
+  ]
+}
