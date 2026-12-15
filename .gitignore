@@ -1,0 +1,9 @@
+# //todo: Add target-specific simulator and cross-compiler outputs.
+build/
+.venv/
+build*/
+.cache/
+*.o
+*.a
+*.dSYM/
+compile_commands.json
